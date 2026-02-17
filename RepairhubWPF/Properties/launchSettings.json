@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "RepairhubWPF": {
+      "commandName": "Project"
+    },
+    "RepairhubCA": {
+      "commandName": "Project",
+      "commandLineArgs": "--stat"
+    }
+  }
+}
